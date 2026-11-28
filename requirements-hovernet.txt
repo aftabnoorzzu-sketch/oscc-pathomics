@@ -1,0 +1,2 @@
+# Optional upstream HoVer-Net+ adapter. Install in a separate environment if needed.
+tiatoolbox==2.1.3

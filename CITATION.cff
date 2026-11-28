@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript and describe this code as a reconstruction unless verified against original source."
+title: "Morphology-Based Tumor-Immune Spatial Pathomics for Prognostic Assessment in Oral Squamous Cell Carcinoma: reconstructed research implementation"
+authors:
+  - family-names: Aftab
+    given-names: Muhammad
+  - family-names: Shafiq
+    given-names: Aqsa
+version: "0.1.0-reconstruction"
+type: software

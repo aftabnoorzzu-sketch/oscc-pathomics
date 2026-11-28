@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "tile_size": 256,
+  "target_mpp": 0.5,
+  "minimum_tissue": 0.6,
+  "minimum_nucleus_pixels": 30,
+  "edge_radius_um": 100.0,
+  "edge_epsilon_um": 0.001,
+  "fusion_grid": 4,
+  "patch_dim": 1024,
+  "graph_hidden": 64,
+  "graph_dim": 128,
+  "mil_hidden": 256,
+  "attention_hidden": 128,
+  "epochs": 50,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "tile_batch_size": 16,
+  "bootstrap_replicates": 1000,
+  "calibration_groups": 3,
+  "cox_penalizer": 0.01,
+  "pretrained": true
+}
