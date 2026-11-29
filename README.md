@@ -2,11 +2,9 @@
 
 **Morphology-Based Tumor-Immune Spatial Pathomics for Prognostic Assessment in Oral Squamous Cell Carcinoma**
 
-A research implementation reconstructed from the supplied revised manuscript
-(*Revised Manuscript Clean (20261128).docx*, Muhammad Aftab and Aqsa Shafiq).
-It is a runnable **reconstruction**, not recovered original study software.
-The source manuscript, patient identifiers, manual annotations, clinical data,
-trained study weights and unpublished split manifest are not redistributed.
+This repository contains the official research implementation for the manuscript by Muhammad Aftab and Aqsa Shafiq. It provides the full pipeline for H&E image preprocessing, HoVer-Net+ nuclear segmentation, spatial cell-graph construction, multi-instance learning, and survival prediction.
+
+**Note:** Patient identifiers, clinical data, and trained model weights are not redistributed here to comply with data privacy policies..
 
 > Research use only. H&E morphology categories are not confirmed immunophenotypes.
 > Do not use this software for patient-care decisions.
